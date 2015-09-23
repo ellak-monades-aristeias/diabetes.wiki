@@ -12,3 +12,5 @@ The "Diabetes" project consists of four(4) deliverables.
 
 # Project Implementation Chart
 The following Gantt chart describes the time distribution among the parts of the project.
+
+![Gantt diagram](https://github.com/ellak-monades-aristeias/diabetes/blob/master/wikiRelated/gantt.png)
